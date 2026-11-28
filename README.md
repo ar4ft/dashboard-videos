@@ -17,7 +17,19 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (358)
+## Videos (365)
+
+### 2026-11-28 (7)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| The Honeycomb Conjecture: Why Bees Build Hexagons | [reading-abakcus-honeycomb-conjecture.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-1/reading-abakcus-honeycomb-conjecture.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9c20822783392ec3f6042fe8992b9677b9f8d476/reading-abakcus-honeycomb-conjecture.mp4) | [story](https://abakcus.com/articles/honeycomb-conjecture) | 2026-11-28 08:14 |  |
+| 9/UX: a Macintosh-inspired desktop for 9front | [hn-50672008.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-1/hn-50672008.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ae8d951706a8da7d2100ed931c12169e0a556b1b/hn-50672008.mp4) | [story](https://progrium.github.io/9ux/) | 2026-11-28 08:13 |  |
+| Tabernetes: A Kubernetes cluster whose nodes are browser tabs | [hn-50672521.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-1/hn-50672521.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cba6f63cda115c9b78ae5a3ffa4310e2949bfa2f/hn-50672521.mp4) | [story](https://tabernet.es/) | 2026-11-28 08:13 |  |
+| Google's DeepCrossAttention achieves comparable model quality up to 3x faster | [hn-50672565.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-1/hn-50672565.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@27eefa780b09fe51519cc47f1e518043de0cb120/hn-50672565.mp4) | [story](https://research.google/blog/supercharging-transformer-residual-connections/) | 2026-11-28 08:12 |  |
+| The Mathematics of Snowflakes | [reading-abakcus-mathematics-of-snowflakes.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-1/reading-abakcus-mathematics-of-snowflakes.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@707c738397813092c0e4f410e38414801aa3fe11/reading-abakcus-mathematics-of-snowflakes.mp4) | [story](https://abakcus.com/articles/mathematics-of-snowflakes) | 2026-11-28 08:11 |  |
+| Knuth: Moratorium on Error Reports | [hn-50674452.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-1/hn-50674452.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6c942c9b5cb276604979f79cf070df7adada52a9/hn-50674452.mp4) | [story](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html) | 2026-11-28 08:11 |  |
+| Swift Saw the Secrets of Space Before Falling to Earth | [reading-wired-swift-saw-the-secrets-of-space-before-falling-to-earth.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-1/reading-wired-swift-saw-the-secrets-of-space-before-falling-to-earth.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@473dc760e3dacbb5bd0ac2f00377696607122afc/reading-wired-swift-saw-the-secrets-of-space-before-falling-to-earth.mp4) | [story](https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/) | 2026-11-28 08:10 |  |
 
 ### 2026-11-27 (46)
 
