@@ -17,12 +17,17 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (372)
+## Videos (377)
 
-### 2026-11-28 (14)
+### 2026-11-28 (19)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| The Birthday Paradox: Why 23 People Are Enough | [reading-abakcus-birthday-paradox.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-2/reading-abakcus-birthday-paradox.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a075f954f59d72956225a440f257121f3a9ddfb1/reading-abakcus-birthday-paradox.mp4) | [story](https://abakcus.com/articles/birthday-paradox) | 2026-11-28 18:08 |  |
+| Does Task Framing Change How Claude Code Works? A Preliminary Study | [hn-50676390.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-2/hn-50676390.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3a028048fec0ab957c7a38bad368e3a77aaa8ebd/hn-50676390.mp4) | [story](https://xinyadu.github.io/blog/claude-code-sabotage.html) | 2026-11-28 18:07 |  |
+| GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims | [hn-50676752.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-2/hn-50676752.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3b61aa263dbe8179681ba0939b70a8bd5ab11d70/hn-50676752.mp4) | [story](https://malspark.com/blog/malicious-gguf-models-hugging-face/) | 2026-11-28 18:07 |  |
+| Show HN: Luciole Mono – terminal font designed for legibility | [hn-50677091.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-2/hn-50677091.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fc50b7db897b0fc1bcdf48d074687c70274288a1/hn-50677091.mp4) | [story](https://scriptor-pro.github.io/luciole-mono/) | 2026-11-28 18:06 |  |
+| Gmail "Send as" ends January 2027 | [hn-50681509.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-1/hn-50681509.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@64d1847871fa9c24745e4db0d5c1eda7b2c2c72f/hn-50681509.mp4) | [story](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) | 2026-11-28 18:06 |  |
 | The Honeycomb Conjecture: Why Bees Build Hexagons | [reading-abakcus-honeycomb-conjecture.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-1/reading-abakcus-honeycomb-conjecture.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9a9a07b9352d38305ba41ef8b0d86dcc31a6c9ec/reading-abakcus-honeycomb-conjecture.mp4) | [story](https://abakcus.com/articles/honeycomb-conjecture) | 2026-11-28 08:26 |  |
 | Citroën Hydraulic System | [hn-50662313.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-1/hn-50662313.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a23547fba1a8e981e9bb7e65eb86dab28621b2b7/hn-50662313.mp4) | [story](https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html) | 2026-11-28 08:25 |  |
 | Rayshader 1.0: Exit the Matrix | [hn-50667371.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261128-1/hn-50667371.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2cfc6f7d0d4b5fcad4cac6d815e9c36119749665/hn-50667371.mp4) | [story](https://www.tylermw.com/posts/rayverse/rayshader-1-0-exit-the-matrix.html) | 2026-11-28 08:25 |  |
