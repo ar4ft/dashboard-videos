@@ -17,12 +17,13 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (398)
+## Videos (399)
 
-### 2026-11-29 (13)
+### 2026-11-29 (14)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| Optimizing Rustc's next trait solver | [hn-50641990.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261129-1/hn-50641990.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@625a26f13fdaa7001607ca0df8853978d9cdddd6/hn-50641990.mp4) | [story](https://donsz.nl/blog/optimizing-rustcs-next-trait-solver) | 2026-11-29 09:00 |  |
 | Silently degrading the model's capabilities is sabotage | [hn-50678901.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261129-1/hn-50678901.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@62ca13e70b940a96d35072354ecd7f0af2a862af/hn-50678901.mp4) | [story](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) | 2026-11-29 08:56 |  |
 | The importance of understanding what the fuck is going on | [hn-50682381.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261129-1/hn-50682381.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f3cca957e272fd426beaf5423e36881e7cac84ef/hn-50682381.mp4) | [story](https://blog.jsbarretto.com/post/understanding) | 2026-11-29 08:55 |  |
 | PocketBase has moved off GitHub | [hn-50682659.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261129-1/hn-50682659.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bfe355ed76d041559539bcdbab9ccf35ce04d218/hn-50682659.mp4) | [story](https://github.com/pocketbase/pocketbase/issues/7872) | 2026-11-29 08:55 |  |
