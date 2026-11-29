@@ -17,7 +17,18 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (385)
+## Videos (391)
+
+### 2026-11-29 (6)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| The importance of understanding what the fuck is going on | [hn-50682381.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261129-1/hn-50682381.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f4c0e0f4dc7713cb8a2642e62a805a2f8a168307/hn-50682381.mp4) | [story](https://blog.jsbarretto.com/post/understanding) | 2026-11-29 08:13 |  |
+| The Staircase Paradox: Why π Is Not 4 | [reading-abakcus-staircase-paradox.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261129-1/reading-abakcus-staircase-paradox.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@048f8dde867c68f627e301935e559151117339b5/reading-abakcus-staircase-paradox.mp4) | [story](https://abakcus.com/articles/staircase-paradox) | 2026-11-29 08:13 |  |
+| How Richard Feynman Taught Himself Calculus | [reading-abakcus-feynman-taught-himself-calculus.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261129-1/reading-abakcus-feynman-taught-himself-calculus.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e42aa5dde75ed17a8208293174b3f4f938245969/reading-abakcus-feynman-taught-himself-calculus.mp4) | [story](https://abakcus.com/articles/feynman-taught-himself-calculus) | 2026-11-29 08:12 |  |
+| Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan | [hn-50683972.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261129-1/hn-50683972.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@96455c6944b6a67e713509652ed267e56eb6c782/hn-50683972.mp4) | [story](https://adamgreenough.net/blog/wordpress-php-versions/) | 2026-11-29 08:11 |  |
+| FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have | [hn-50685643.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261129-1/hn-50685643.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@51ec853e8334c79d72bf37a8e7f746ffa9859f2f/hn-50685643.mp4) | [story](https://arxiv.org/abs/2609.37693) | 2026-11-29 08:11 |  |
+| A Complete Guide to the Global Crackdown on Meta Smart Glasses | [reading-wired-a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261129-1/reading-wired-a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1a8df1c8a7ddbd9fec611c82be8db55520defeac/reading-wired-a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses.mp4) | [story](https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/) | 2026-11-29 08:10 |  |
 
 ### 2026-11-28 (27)
 
