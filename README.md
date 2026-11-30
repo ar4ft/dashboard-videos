@@ -17,7 +17,23 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (414)
+## Videos (425)
+
+### 2026-11-30 (11)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| So, I rewrote my game in C3 | [hn-50671342.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50671342.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7b3d7dfcaf536398621478320441e555652d98fe/hn-50671342.mp4) | [story](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/) | 2026-11-30 08:17 |  |
+| The state of Rust allocators in 2026: stabilised | [hn-50676130.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50676130.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c8a9190f97daf2ee14ef73c36f705844816e4a81/hn-50676130.mp4) | [story](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/) | 2026-11-30 08:16 |  |
+| "This message has been on the screen for almost two hours now." | [hn-50680841.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50680841.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eae8602473f8f19606b782c454c211ce1cf37369/hn-50680841.mp4) | [story](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/) | 2026-11-30 08:16 |  |
+| Self-hosted software development factory | [hn-50693617.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50693617.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@212958ec4d87b3b1fcda02eb72427a5c8b29281c/hn-50693617.mp4) | [story](https://kudmitry.com/articles/self-hosted-software-development-factory/) | 2026-11-30 08:15 |  |
+| Claude and I found a dwarf planet candidate | [hn-50693649.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50693649.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8c85ab8b1858169d5921943011a64c8e9261052c/hn-50693649.mp4) | [story](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) | 2026-11-30 08:14 |  |
+| How al-Biruni Measured the Earth from a Mountain | [reading-abakcus-biruni-measures-the-earth.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/reading-abakcus-biruni-measures-the-earth.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b99f67932974cb2d221c179f3a67da9cfe8dd19d/reading-abakcus-biruni-measures-the-earth.mp4) | [story](https://abakcus.com/articles/biruni-measures-the-earth) | 2026-11-30 08:13 |  |
+| The Monty Hall Problem: Why You Should Always Switch Doors | [reading-abakcus-monty-hall-problem.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/reading-abakcus-monty-hall-problem.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d8f57b0642095168e3c3d2e96d8b8c95e35bfe70/reading-abakcus-monty-hall-problem.mp4) | [story](https://abakcus.com/articles/monty-hall-problem) | 2026-11-30 08:12 |  |
+| Looped Models are Fast Multi-Token Predictors | [hn-50694426.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50694426.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0bb1460f7d265757ab7c386b4e1e0000058b1f07/hn-50694426.mp4) | [story](https://arxiv.org/abs/2611.33896) | 2026-11-30 08:12 |  |
+| Sudoku's Hidden Rule | [hn-50695539.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50695539.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2a2df5d4df8dab6d247640f1d84837da1a5279b1/hn-50695539.mp4) | [story](https://cyrusjavan.com/posts/solving-with-uniqueness/) | 2026-11-30 08:11 |  |
+| Emulator for Symbolics XL-1200 Lisp machine | [hn-50695689.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50695689.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@40864a260e3ec337dc15be0d028cfaaab02be6bb/hn-50695689.mp4) | [story](https://unya.github.io/xl1200-emu/) | 2026-11-30 08:10 |  |
+| Roc version 0.1.0, eight years in the making | [hn-50698834.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50698834.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ef55a2af1f2634717877116562a45651c1cfacbd/hn-50698834.mp4) | [story](https://rtfeldman.com/roc-0.1.0) | 2026-11-30 08:09 |  |
 
 ### 2026-11-29 (29)
 
