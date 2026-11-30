@@ -17,12 +17,17 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (438)
+## Videos (443)
 
-### 2026-11-30 (24)
+### 2026-11-30 (29)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| iOS on iPod Nano | [hn-50678290.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-3/hn-50678290.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9506c232f204d63d27e959c8ea8d9c62e8333264/hn-50678290.mp4) | [story](https://github.com/nfzerox/iOSOniPodNano) | 2026-11-30 18:49 |  |
+| Post-quantum encryption adoption | [hn-50693569.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-3/hn-50693569.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e91f55a91b48582f0f10e1e98d8a3a2de471b57d/hn-50693569.mp4) | [story](https://radar.cloudflare.com/post-quantum) | 2026-11-30 18:48 |  |
+| Why Did This SwiftUI Screen Fetch Twice? | [reading-medium-why-did-this-swiftui-screen-fetch-twice-e17d642fcb3a.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-3/reading-medium-why-did-this-swiftui-screen-fetch-twice-e17d642fcb3a.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7f23f85d5d091b041cb4e7f5ed756b482d31b8fc/reading-medium-why-did-this-swiftui-screen-fetch-twice-e17d642fcb3a.mp4) | [story](https://medium.com/@euijjang97/why-did-this-swiftui-screen-fetch-twice-e17d642fcb3a) | 2026-11-30 18:48 |  |
+| Safari quietly got an MCP server, and almost nobody noticed | [reading-medium-safari-quietly-got-an-mcp-server-and-almost-nobody-noticed-ab600b.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-2/reading-medium-safari-quietly-got-an-mcp-server-and-almost-nobody-noticed-ab600b.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a2faca8b6eac7e72cfa21a1fd5ead0a6f4f91c65/reading-medium-safari-quietly-got-an-mcp-server-and-almost-nobody-noticed-ab600b.mp4) | [story](https://medium.com/@sisarahitesh/safari-quietly-got-an-mcp-server-and-almost-nobody-noticed-ab600b654e49) | 2026-11-30 18:47 |  |
+| DeepSeek V4.1 | [reading-medium-deepseek-v4-1-bc975452b9d5.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-2/reading-medium-deepseek-v4-1-bc975452b9d5.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8754ea666f98ab45df213ab366bf08251ab9af71/reading-medium-deepseek-v4-1-bc975452b9d5.mp4) | [story](https://systemdesignacademy.medium.com/deepseek-v4-1-bc975452b9d5) | 2026-11-30 18:47 |  |
 | The 140 Best Physics Books, Subject by Subject | [reading-abakcus-140-best-physics-books.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-2/reading-abakcus-140-best-physics-books.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3c9179469f6c83f29e8e078c9073de98cac73f03/reading-abakcus-140-best-physics-books.mp4) | [story](https://abakcus.com/book-lists/best-physics-books) | 2026-11-30 18:17 |  |
 | Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs | [hn-50698903.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-2/hn-50698903.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2aa714f0171a02bbec05fe5c2d3289f34cee18a0/hn-50698903.mp4) | [story](https://github.com/QuixiAI/nvdriver) | 2026-11-30 18:16 |  |
 | AlexNot is a pure-symbolic ARC-AGI-1/2 solver | [hn-50699057.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-2/hn-50699057.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@71435fcf3c261e1b2ec0efee601e9413d6c66910/hn-50699057.mp4) | [story](https://ncase.me/alexnot-paper/AlexNot2026.pdf) | 2026-11-30 18:16 |  |
