@@ -17,12 +17,16 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (425)
+## Videos (429)
 
-### 2026-11-30 (11)
+### 2026-11-30 (15)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| The 140 Best Physics Books, Subject by Subject | [reading-abakcus-140-best-physics-books.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-2/reading-abakcus-140-best-physics-books.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fc31fdf5644674383744af3086324667393437be/reading-abakcus-140-best-physics-books.mp4) | [story](https://abakcus.com/book-lists/best-physics-books) | 2026-11-30 18:06 |  |
+| I built an LLM where Gemini 4 wrote the initial weights as code | [hn-50699217.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-2/hn-50699217.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@99f3c3c723bdb431ea9578c2b9415443a3f2c9d8/hn-50699217.mp4) | [story](https://weights-as-code.pages.dev/) | 2026-11-30 18:05 |  |
+| Uncovering Hidden TCP Throttling in the Linux Kernel | [hn-50699391.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50699391.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5186c61908ae30bfa7653c396781547912deb0a8/hn-50699391.mp4) | [story](https://www.cdn77.com/blog/debugging-nginx-linux-contribution) | 2026-11-30 18:05 |  |
+| We Must Pace the Frontier, Part 2 | [hn-50699609.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50699609.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c2df37771539a99d04628dd5977f2afbf9bb1c81/hn-50699609.mp4) | [story](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) | 2026-11-30 18:04 |  |
 | So, I rewrote my game in C3 | [hn-50671342.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50671342.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7b3d7dfcaf536398621478320441e555652d98fe/hn-50671342.mp4) | [story](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/) | 2026-11-30 08:17 |  |
 | The state of Rust allocators in 2026: stabilised | [hn-50676130.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50676130.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c8a9190f97daf2ee14ef73c36f705844816e4a81/hn-50676130.mp4) | [story](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/) | 2026-11-30 08:16 |  |
 | "This message has been on the screen for almost two hours now." | [hn-50680841.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261130-1/hn-50680841.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eae8602473f8f19606b782c454c211ce1cf37369/hn-50680841.mp4) | [story](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/) | 2026-11-30 08:16 |  |
