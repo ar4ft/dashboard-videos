@@ -17,12 +17,16 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (465)
+## Videos (469)
 
-### 2026-12-01 (22)
+### 2026-12-01 (26)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| Backblaze sending the names of files on B2 to an ad tracker again | [hn-50717723.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-2/hn-50717723.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2779cba001237d812f3f119f0d561a6456def552/hn-50717723.mp4) | [story](https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b) | 2026-12-01 18:21 |  |
+| Encryption Underpins the Modern Internet. Is It Still Safe? | [reading-inc-91445019.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-2/reading-inc-91445019.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2b4fa515e2d3a518199aaa8cd7ab57d2f2c8feb7/reading-inc-91445019.mp4) | [story](https://www.inc.com/chloe-aiello/encryption-underpins-the-modern-internet-is-it-still-safe/91445019) | 2026-12-01 18:20 |  |
+| RAG Is More Than Vector Search: A Production Architecture Walkthrough | [reading-medium-rag-is-more-than-vector-search-a-production-architecture-walkthro.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-2/reading-medium-rag-is-more-than-vector-search-a-production-architecture-walkthro.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c0308f44299608a047c38a865bbdca294a23e0a9/reading-medium-rag-is-more-than-vector-search-a-production-architecture-walkthro.mp4) | [story](https://medium.com/@savitham.sse23/rag-is-more-than-vector-search-a-production-architecture-walkthrough-31a113fb5cfa) | 2026-12-01 18:20 |  |
+| Impact of a Smartwatch Hypertension Notification Feature for Screening | [hn-50722140.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-2/hn-50722140.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1a37aad882abd31458566c254b5dfb263ab62d0c/hn-50722140.mp4) | [story](https://jamanetwork.com/journals/jama/fullarticle/2844767) | 2026-12-01 18:19 |  |
 | How Smart Scales Measure Body Fat, Muscle and Bone | [reading-abakcus-how-smart-scales-measure-body-fat.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-2/reading-abakcus-how-smart-scales-measure-body-fat.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@748016850a8acad353334e579c7c5a55a4b7b91f/reading-abakcus-how-smart-scales-measure-body-fat.mp4) | [story](https://abakcus.com/articles/how-smart-scales-measure-body-fat) | 2026-12-01 18:09 |  |
 | M.C. Escher and Mathematics: How He Drew the Impossible | [reading-abakcus-escher-mathematics.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-2/reading-abakcus-escher-mathematics.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@089e6f307d4271e8b3ab118f29176c3ad913e1a2/reading-abakcus-escher-mathematics.mp4) | [story](https://abakcus.com/articles/escher-mathematics) | 2026-12-01 18:09 |  |
 | Clairic and Clairic-flash are now open-weight | [hn-50710269.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-2/hn-50710269.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a9f405ec9fccaeee40dc4050fd4df12ffd099b76/hn-50710269.mp4) | [story](https://blog.cloudflare.com/open-clairic/) | 2026-12-01 18:08 |  |
