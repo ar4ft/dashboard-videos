@@ -17,7 +17,21 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (443)
+## Videos (452)
+
+### 2026-12-01 (9)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| A Visual Guide to Agent Harnesses | [hn-50702171.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-1/hn-50702171.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0098ffc0826e5ac757d47bee7bc092919f8d4875/hn-50702171.mp4) | [story](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) | 2026-12-01 08:12 |  |
+| Show HN: Device, a free open-source DAW for Mac, Windows and Linux | [hn-50704595.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-1/hn-50704595.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4420b559aa006ae7604dca64a00baafa2b9fdb51/hn-50704595.mp4) | [story](https://devicedaw.github.io/) | 2026-12-01 08:11 |  |
+| CrowdGPT – A Collaboratively Trained AI | [hn-50705136.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-1/hn-50705136.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f8985a946dcf163e5f804bc002af8eb47923bf17/hn-50705136.mp4) | [story](https://www.crowdgpt.net/) | 2026-12-01 08:11 |  |
+| Usb2shell: Root on Linux from a USB Plug-In | [hn-50706614.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-1/hn-50706614.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@afc9045846b5d149bc2ef3dbd81be3ad3827940f/hn-50706614.mp4) | [story](https://usb2shell.com/) | 2026-12-01 08:10 |  |
+| Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second | [hn-50707490.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-1/hn-50707490.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ec22eaf10d244573ad31b3e61a745b0de90fb29e/hn-50707490.mp4) | [story](https://bel.belfortlabs.com/) | 2026-12-01 08:09 |  |
+| Initial Assessment of Anthropic's Findings on Lattice Cryptography | [hn-50707834.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-1/hn-50707834.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e99a3c5e01506df890311e5089e1f02614a4ceb0/hn-50707834.mp4) | [story](https://cirg.org/statements/1/) | 2026-12-01 08:09 |  |
+| The 20 Best Biographies of Physicists | [reading-abakcus-best-biographies-of-physicists.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-1/reading-abakcus-best-biographies-of-physicists.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6bcddcf9a2ef6c55bab24e05391c694f284f0791/reading-abakcus-best-biographies-of-physicists.mp4) | [story](https://abakcus.com/book-lists/best-biographies-of-physicists) | 2026-12-01 08:08 |  |
+| The 21 Best Number Theory Books, in Reading Order | [reading-abakcus-best-number-theory-books.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-1/reading-abakcus-best-number-theory-books.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9b2b207e0e7f2a1c5c129e038b4ae34a0c4da714/reading-abakcus-best-number-theory-books.mp4) | [story](https://abakcus.com/book-lists/best-number-theory-books) | 2026-12-01 08:08 |  |
+| Congress Wants to Know What Jensen Huang Knew, and When | [reading-wired-congress-wants-to-know-what-jensen-huang-knew-and-when.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261201-1/reading-wired-congress-wants-to-know-what-jensen-huang-knew-and-when.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4be5c7c6b06dbfe67c22c083b7d5937e1de65091/reading-wired-congress-wants-to-know-what-jensen-huang-knew-and-when.mp4) | [story](https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/) | 2026-12-01 08:07 |  |
 
 ### 2026-11-30 (29)
 
