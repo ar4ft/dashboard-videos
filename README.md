@@ -17,12 +17,13 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (483)
+## Videos (484)
 
-### 2026-12-02 (14)
+### 2026-12-02 (15)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| Physics Books Recommended by a Harvard Physics Student | [reading-abakcus-physics-books-harvard-student.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/reading-abakcus-physics-books-harvard-student.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a2acd1500fc75ffa30240aa98633dff47929193e/reading-abakcus-physics-books-harvard-student.mp4) | [story](https://abakcus.com/book-lists/physics-books-harvard-student) | 2026-12-02 09:33 |  |
 | Z2RAM Claims SRAM Memory Speeds at Much Greater Density | [hn-50720630.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50720630.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@82c753d72a382dabedb3e3d846bf496d8a044246/hn-50720630.mp4) | [story](https://spectrum.ieee.org/sram-memory-z2ram) | 2026-12-02 09:21 |  |
 | Code-driven AI illustrations are more useful than images from image models | [hn-50724017.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50724017.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c2478f996c22c99ef6d642086b98874a3ea5bbdf/hn-50724017.mp4) | [story](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) | 2026-12-02 09:21 |  |
 | OpenMono: The open-source mono font | [hn-50724381.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50724381.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@95c25dc9fb4f90514c5582081687341c722e9f9e/hn-50724381.mp4) | [story](https://openmono.com/) | 2026-12-02 09:20 |  |
