@@ -17,7 +17,22 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (469)
+## Videos (479)
+
+### 2026-12-02 (10)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| Z2RAM Claims SRAM Memory Speeds at Much Greater Density | [hn-50720630.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50720630.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fb286e6086408940c6227787ea5bb561e5e2e84d/hn-50720630.mp4) | [story](https://spectrum.ieee.org/sram-memory-z2ram) | 2026-12-02 08:22 |  |
+| Code-driven AI illustrations are more useful than images from image models | [hn-50724017.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50724017.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@87baf9ff3a5103dafc99949a96af78c22a0edac1/hn-50724017.mp4) | [story](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) | 2026-12-02 08:22 |  |
+| OpenMono: The open-source mono font | [hn-50724381.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50724381.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2bc8d31ca4f8ecab0d2b8a81ded333daba3cd893/hn-50724381.mp4) | [story](https://openmono.com/) | 2026-12-02 08:21 |  |
+| TinyGo 0.45.0 | [hn-50724771.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50724771.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ff3e61215cbf0329a73401969c95a21cec7151d4/hn-50724771.mp4) | [story](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0) | 2026-12-02 08:20 |  |
+| AI Has So Many Problems. Local AI Might Solve Them All | [reading-wired-ai-has-so-many-problems-local-ai-might-solve-them-all.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/reading-wired-ai-has-so-many-problems-local-ai-might-solve-them-all.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3db9efa5380407d877a5d5b0efcfbe9856088d28/reading-wired-ai-has-so-many-problems-local-ai-might-solve-them-all.mp4) | [story](https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/) | 2026-12-02 08:19 |  |
+| The Bitter Lesson Ate Your AI Factory | [hn-50727922.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50727922.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0e4a6ea97d705baa66e5d41256bd5b614ee1b5ad/hn-50727922.mp4) | [story](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/) | 2026-12-02 08:19 |  |
+| EVs outsell petrol cars in EU over a full year for the first time | [hn-50728284.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50728284.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1ea51fb7fbe0a065c69775e709742470ade3b746/hn-50728284.mp4) | [story](https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time) | 2026-12-02 08:18 |  |
+| Formally verifying Erlang/Elixir programs with embedded Lean proofs | [hn-50728332.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50728332.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ff66996c845831efc77ebcb349593b30c0c42b09/hn-50728332.mp4) | [story](https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean) | 2026-12-02 08:18 |  |
+| 1000 tok/sec Qwen3.6-35b-a3b on AMD 8745HS APU | [hn-50728431.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50728431.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1089c45127135973c02d08184472d35c34ff2cec/hn-50728431.mp4) | [story](https://github.com/busterwood/shifter-780m) | 2026-12-02 08:17 |  |
+| Show HN: OffSight – A software camera shutter for Macs with notched cameras | [hn-50728467.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-1/hn-50728467.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d0693afb17239c6857ec99ee07caccf6e8096ae6/hn-50728467.mp4) | [story](https://github.com/StoriInnovations/OffSight) | 2026-12-02 08:16 |  |
 
 ### 2026-12-01 (26)
 
