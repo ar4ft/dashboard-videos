@@ -17,12 +17,16 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (494)
+## Videos (498)
 
-### 2026-12-02 (25)
+### 2026-12-02 (29)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| NSA advises immediate transition to post-quantum cryptography | [hn-50730738.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-2/hn-50730738.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@36c7c2f3ac295c6266c2a9c446c204c0f6a16539/hn-50730738.mp4) | [story](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | 2026-12-02 18:22 |  |
+| NPM crossed 1T monthly downloads in September | [hn-50733695.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-2/hn-50733695.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bb6135904c71303b41eeccd84e974b2bae2fd6f7/hn-50733695.mp4) | [story](https://jonchurch.com/npm-global-trend/) | 2026-12-02 18:22 |  |
+| Linux iowait: The Host Looks Idle While the Disk Queue Is the Outage | [reading-medium-linux-iowait-the-host-looks-idle-while-the-disk-queue-is-the-outa.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-2/reading-medium-linux-iowait-the-host-looks-idle-while-the-disk-queue-is-the-outa.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bce949aba4471f074e1243745699e4091679fdbd/reading-medium-linux-iowait-the-host-looks-idle-while-the-disk-queue-is-the-outa.mp4) | [story](https://medium.com/engineering-playbook/linux-iowait-the-host-looks-idle-while-the-disk-queue-is-the-outage-582355b45e6b) | 2026-12-02 18:21 |  |
+| GPUs Talk Too Much | [reading-medium-gpus-talk-too-much-cae1ac52a09f.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-2/reading-medium-gpus-talk-too-much-cae1ac52a09f.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7dc75b2cee4338b999f6c79a24a76f5480741440/reading-medium-gpus-talk-too-much-cae1ac52a09f.mp4) | [story](https://medium.com/@neilknj/gpus-talk-too-much-cae1ac52a09f) | 2026-12-02 18:21 |  |
 | Getting to Go: The Journey of Go's Garbage Collector | [hn-50701715.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-2/hn-50701715.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bdb696e7fbda83f3095e5b17cffc7c0e2dd0fcff/hn-50701715.mp4) | [story](https://go.dev/blog/ismmkeynote) | 2026-12-02 18:08 |  |
 | The Seven Bridges of Königsberg: Euler’s Impossible Walk | [reading-abakcus-seven-bridges-of-konigsberg.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-2/reading-abakcus-seven-bridges-of-konigsberg.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@904b4436ed2217a4008ab561631511fc5b7dc3ec/reading-abakcus-seven-bridges-of-konigsberg.mp4) | [story](https://abakcus.com/articles/seven-bridges-of-konigsberg) | 2026-12-02 18:07 |  |
 | CellGemma – Model built to help accelerate discovery of new cancer therapies | [hn-50726701.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261202-2/hn-50726701.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5e1c7fa34cf1c34f08b418d2b8bba88ba91e9ef5/hn-50726701.mp4) | [story](https://deepmind.google/models/gemma/cellgemma/) | 2026-12-02 18:07 |  |
