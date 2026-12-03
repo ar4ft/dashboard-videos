@@ -17,7 +17,21 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (498)
+## Videos (507)
+
+### 2026-12-03 (9)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| The end of freelance web development | [hn-50732864.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261203-1/hn-50732864.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bb44f3a44b44b6f1d0fd702d60a3dad09ceeac33/hn-50732864.mp4) | [story](https://marcarea.com/weblog/2026/11/04/ai-and-me) | 2026-12-03 08:18 |  |
+| Laravel Go | [hn-50733083.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261203-1/hn-50733083.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3f51e9df9817a5499e3adff9bce8591921b5138b/hn-50733083.mp4) | [story](https://github.com/laravel/go) | 2026-12-03 08:18 |  |
+| Amber Eye: a Slay the Spire engine approaching top-level play | [hn-50733552.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261203-1/hn-50733552.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d6b6fa2bd9638ab5664d40766fefba5c42e3175d/hn-50733552.mp4) | [story](https://8e9f.github.io/amber_eye/) | 2026-12-03 08:17 |  |
+| What to Make of the NSA Advisory | [hn-50734452.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261203-1/hn-50734452.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c1ffefa666faba5f9a27eb2bbac1c3dd0d765227/hn-50734452.mp4) | [story](https://words.filippo.io/nsa-advisory/) | 2026-12-03 08:17 |  |
+| Anthropic and OpenAI should release their secret internal models | [hn-50735572.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261203-1/hn-50735572.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cb8a013a2404ab749d26166d787a1d45e60436fa/hn-50735572.mp4) | [story](https://www.dwarkesh.com/p/no-internal-external-gap) | 2026-12-03 08:16 |  |
+| Agent harnesses need their eBPF | [hn-50740535.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261203-1/hn-50740535.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1d3c0ac173abe8fd2a4df5b08764c6ddb466ef68/hn-50740535.mp4) | [story](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) | 2026-12-03 08:15 |  |
+| Joint statement on transition to post-quantum cryptography | [hn-50740554.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261203-1/hn-50740554.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f98bd5cad02bf60c6977cdf743bd13392861aed4/hn-50740554.mp4) | [story](https://openai.com/index/joint-statement-post-quantum-cryptography/) | 2026-12-03 08:15 |  |
+| Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios | [hn-50742379.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261203-1/hn-50742379.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3864d225e9704b3a520583fa9504c10b138e3dfd/hn-50742379.mp4) | [story](https://github.com/welcome-to-the-sunny-side/misa77/tree/main) | 2026-12-03 08:14 |  |
+| Anatomy of an AI Kill Chain | [hn-50742477.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261203-1/hn-50742477.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1c7ee9a2d761abe437f46505721dc61a041cfeab/hn-50742477.mp4) | [story](https://ai-killchain.airwars.org) | 2026-12-03 08:13 |  |
 
 ### 2026-12-02 (29)
 
