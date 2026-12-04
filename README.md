@@ -17,7 +17,24 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (542)
+## Videos (554)
+
+### 2026-12-04 (12)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| Man hooks up his 1994 Jeep Cherokee to ChatGPT | [hn-50736151.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/hn-50736151.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0b04603271cfff1afe33b2d547c46e6267c93d05/hn-50736151.mp4) | [story](https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding) | 2026-12-04 08:27 |  |
+| Launching S3 Wormhole | [hn-50736311.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/hn-50736311.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a47955318b74c4eb0b4e9ded98249cc8e00335cf/hn-50736311.mp4) | [story](https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html) | 2026-12-04 08:26 |  |
+| Rex is now available to everyone | [hn-50749139.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/hn-50749139.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3b4fa42c8b0b10352900a777389f6dc7a95fcd98/hn-50749139.mp4) | [story](https://www.superlogical.com/updates/rex-available-to-everyone) | 2026-12-04 08:26 |  |
+| Flux 3.1 Image | [hn-50750293.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/hn-50750293.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d42a0222449b603273bdfd018e3704eddce14ff4/hn-50750293.mp4) | [story](https://bfl.ai/blog/flux-3-1) | 2026-12-04 08:25 |  |
+| Honeypots that hack the hacking agent back | [hn-50752625.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/hn-50752625.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@39a49a76c3c6f94e72c63f118e8917ae7957821f/hn-50752625.mp4) | [story](https://github.com/NebuSec/ArtexPot) | 2026-12-04 08:24 |  |
+| Personal Finance in Claude | [hn-50754549.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/hn-50754549.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d64d9594e7c552133ee63cc22b15a9c0759af770/hn-50754549.mp4) | [story](https://claude.com/resources/articles/introducing-personal-finance-in-claude) | 2026-12-04 08:24 |  |
+| Qwen4-35B-A3B | [hn-50755448.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/hn-50755448.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@730c490806fd7f480de5857f991a8f43e797dc93/hn-50755448.mp4) | [story](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 2026-12-04 08:23 |  |
+| Keeping HTTPS Connections Safe in Chrome | [hn-50756729.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/hn-50756729.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@05dacb82e61fb246e022e93ddf16fdab00cdb447/hn-50756729.mp4) | [story](https://blog.google/security/keeping-https-connections-safe-in-chrome/) | 2026-12-04 08:22 |  |
+| Intellectual Debt After Generative AI | [hn-50757517.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/hn-50757517.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bbd2e35693e19219b1ae68af58a9830adf84c95f/hn-50757517.mp4) | [story](https://www.noemamag.com/intellectual-debt-after-generative-ai/) | 2026-12-04 08:22 |  |
+| AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI | [reading-wired-ai-generated-math-problems-humans-fix-it.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/reading-wired-ai-generated-math-problems-humans-fix-it.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0b510a8c6ef88d69b34be88f81ef7483e5d89bb0/reading-wired-ai-generated-math-problems-humans-fix-it.mp4) | [story](https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/) | 2026-12-04 08:21 |  |
+| Hilbert's Hotel: The Infinite Hotel Paradox, Explained | [reading-abakcus-hilberts-hotel.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/reading-abakcus-hilberts-hotel.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@daef5d9d88c968f3bc2730b1f7b91dff3a130215/reading-abakcus-hilberts-hotel.mp4) | [story](https://abakcus.com/articles/hilberts-hotel) | 2026-12-04 08:21 |  |
+| Évariste Galois: The Night Before the Duel | [reading-abakcus-evariste-galois.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261204-1/reading-abakcus-evariste-galois.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@dd92814ada663fb755739f261a60082011178546/reading-abakcus-evariste-galois.mp4) | [story](https://abakcus.com/articles/evariste-galois) | 2026-12-04 08:20 |  |
 
 ### 2026-12-03 (44)
 
