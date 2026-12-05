@@ -17,7 +17,19 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (586)
+## Videos (593)
+
+### 2026-12-05 (7)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| CleanYourTV: Remove Ads and Bloat from Android TV and Google TV | [hn-50762368.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-1/hn-50762368.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@23ae6929b71df5c24abf03aa441e2bc76f6f0359/hn-50762368.mp4) | [story](https://cleanyour.tv) | 2026-12-05 08:12 |  |
+| The spectrum between coding and vibe coding | [hn-50763084.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-1/hn-50763084.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@84c13940dd7dc0ee1106b44f3d266d8a6dc9a159/hn-50763084.mp4) | [story](https://dmitryfrank.com/articles/ai_for_coding_in_2026) | 2026-12-05 08:11 |  |
+| OpenAI's matrix multiplication paper solved a harder problem in computer science | [hn-50767519.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-1/hn-50767519.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@57993c15edc5489d7e5e6bcd7546b9119addf8ae/hn-50767519.mp4) | [story](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/) | 2026-12-05 08:11 |  |
+| How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519 | [hn-50767789.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-1/hn-50767789.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8c84daac1d837243e878f75d146bf27f5dc89fa4/hn-50767789.mp4) | [story](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) | 2026-12-05 08:10 |  |
+| My OpenAI Dot made a discovery without me asking | [hn-50768834.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-1/hn-50768834.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@38aae1785639e99b497474dbcffc57a63baaf48d/hn-50768834.mp4) | [story](https://echo.ls/dots-cwc/) | 2026-12-05 08:09 |  |
+| Make Me a Million-Bench: a benchmark where AIs build companies in the real world | [hn-50769052.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-1/hn-50769052.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4ab41b27bbfc0a1ade5e6974ba81f867cb52343a/hn-50769052.mp4) | [story](https://andonlabs.com/evals/mmm-bench) | 2026-12-05 08:09 |  |
+| Valentine's Day Gifts for Math and Science Lovers | [reading-abakcus-valentines-day-gifts-for-math-and-science-lovers.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-1/reading-abakcus-valentines-day-gifts-for-math-and-science-lovers.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@385f9b30aa29d5367943e8ed09c707977a325680/reading-abakcus-valentines-day-gifts-for-math-and-science-lovers.mp4) | [story](https://abakcus.com/articles/valentines-day-gifts-for-math-and-science-lovers) | 2026-12-05 08:08 |  |
 
 ### 2026-12-04 (44)
 
