@@ -17,12 +17,20 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (610)
+## Videos (618)
 
-### 2026-12-05 (24)
+### 2026-12-05 (32)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| Somebody Made a Better Desktop App for Spotify | [reading-wired-somebody-made-a-better-desktop-app-for-spotify.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-3/reading-wired-somebody-made-a-better-desktop-app-for-spotify.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@342c139bfe3fe893d645f8283deaff7af608ca9c/reading-wired-somebody-made-a-better-desktop-app-for-spotify.mp4) | [story](https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/) | 2026-12-05 18:09 |  |
+| OpenAI mcpfs: MCP Filesystem Tools | [hn-50773105.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-3/hn-50773105.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c82fa167a797332ef7f88f59e461ee69661db8c1/hn-50773105.mp4) | [story](https://github.com/openai/mcpfs) | 2026-12-05 18:09 |  |
+| Why not rewrite ESLint in Rust? | [hn-50773224.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-3/hn-50773224.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c6c130c58a12709a8bc8629418f23a52ba42d975/hn-50773224.mp4) | [story](https://github.com/eslint/eslint/discussions/21626) | 2026-12-05 18:08 |  |
+| Reinforcement Learning from Verifiable Rewards (eBook) | [hn-50773827.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-3/hn-50773827.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f504d976d2a274b423c7335d5b3c1cfae94744a7/hn-50773827.mp4) | [story](https://rlvrbook.com/) | 2026-12-05 18:07 |  |
+| Mistral Vibe: The coding agent for chonky codebases | [hn-50774578.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-3/hn-50774578.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c51e61441c6ed95c9208cff93b849ae7785754d5/hn-50774578.mp4) | [story](https://mistral.ai/products/vibe/) | 2026-12-05 18:07 |  |
+| Joint statement from Anthropic and OpenAI on recent advances in cryptography | [hn-50775641.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-2/hn-50775641.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7cca16b69e44584436b796a54eea5b06cf64093c/hn-50775641.mp4) | [story](https://www.anthropic.com/news/joint-statement-cryptography) | 2026-12-05 18:06 |  |
+| Yes, P-256 is probably cooked | [hn-50775795.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-2/hn-50775795.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8202a1faf5c4fb303f325b0d6507b4c0d14a348e/hn-50775795.mp4) | [story](https://www.int08h.com/post/how-cooked-are-your-keys/) | 2026-12-05 18:05 |  |
+| RSS Still Works | [hn-50778105.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-2/hn-50778105.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5bb4bf8c96df4bd8202235091bfa158bdbf37f1d/hn-50778105.mp4) | [story](https://toolbox.rss.here.now/) | 2026-12-05 18:05 |  |
 | Open Source Volumetric Capture | [hn-50764457.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-2/hn-50764457.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6adfbf9ee44b3d740a0b250775fcf0f643db64e3/hn-50764457.mp4) | [story](https://ritmps.github.io/chumps/) | 2026-12-05 14:47 |  |
 | OpenAI: Smooth four-dimensional Poincaré conjecture disproved \[pdf\] | [hn-50769342.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-2/hn-50769342.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cc071b9a1e31775c7bd2b23da60de279082ea98c/hn-50769342.mp4) | [story](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) | 2026-12-05 14:46 |  |
 | What broke when I enabled PQC for Git and SSH | [hn-50770294.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261205-2/hn-50770294.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@de351343d148574a5d58f11e1faa707f12fe678e/hn-50770294.mp4) | [story](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f) | 2026-12-05 14:46 |  |
