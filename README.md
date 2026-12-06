@@ -17,7 +17,22 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (624)
+## Videos (634)
+
+### 2026-12-06 (10)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| Your Attention Costs $100k | [hn-50772169.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50772169.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@13ef5cbf1fd32abcec77ecf606565cf5a851bbe4/hn-50772169.mp4) | [story](https://tornikeo.com/your-attention-costs-100k/) | 2026-12-06 08:12 |  |
+| DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166 | [hn-50776787.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50776787.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c125e25d2e91d6812d68ccec675d8528fe9428df/hn-50776787.mp4) | [story](https://dreamstation.systems/personal/dkimdebian.html) | 2026-12-06 08:12 |  |
+| The need for at least a third mobile OS option | [hn-50776982.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50776982.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a94910249ed1c784314dfe818f334ee7970f3a32/hn-50776982.mp4) | [story](https://blog.ovalerio.net/archives/3359) | 2026-12-06 08:11 |  |
+| OpenBridge, a modern standard for industrial UIs | [hn-50778049.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50778049.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e077247d5d0eeadddb4ba6876f46ead6731fc2e8/hn-50778049.mp4) | [story](https://www.openbridge.no) | 2026-12-06 08:11 |  |
+| I gave Claude a $100 drone and some instructions | [hn-50778976.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50778976.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@05fcf0fb5561ee480528d650db1d6193cf2ba7f4/hn-50778976.mp4) | [story](https://oleksgorpynich.com/blog/claude-drone) | 2026-12-06 08:10 |  |
+| The bitter lesson for agent memory | [hn-50779419.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50779419.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@39b81a22717345318e9fecc37de6203af61ddc74/hn-50779419.mp4) | [story](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) | 2026-12-06 08:10 |  |
+| Linux 7.3 on a stock 4 MB Macintosh Plus | [hn-50779630.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50779630.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ac809bf3efa2df8d836a0e729c3b6323b3cef741/hn-50779630.mp4) | [story](https://github.com/ActionRetro/nugget-linux) | 2026-12-06 08:09 |  |
+| Plato's Key-a rotation and a global scale let an LLM use other's representations | [hn-50780294.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50780294.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@03ef7282814065b2d4750e5a9e810b7bf7f9daa4/hn-50780294.mp4) | [story](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) | 2026-12-06 08:08 |  |
+| MAI Transcribe 2.5: The new frontier of speech recognition | [hn-50780836.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50780836.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6a0dbcf3f4334ff49f661823206b6fb97e1c1538/hn-50780836.mp4) | [story](https://microsoft.ai/news/mai-transcribe-2-5/) | 2026-12-06 08:08 |  |
+| The History of Calculus: Who Invented It and How | [reading-abakcus-history-of-calculus.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/reading-abakcus-history-of-calculus.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fe490d0ca1e70547e5aa21e09554afccae00b5f9/reading-abakcus-history-of-calculus.mp4) | [story](https://abakcus.com/articles/history-of-calculus) | 2026-12-06 08:07 |  |
 
 ### 2026-12-05 (38)
 
