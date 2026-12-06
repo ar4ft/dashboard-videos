@@ -17,12 +17,19 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (638)
+## Videos (645)
 
-### 2026-12-06 (14)
+### 2026-12-06 (21)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| Intel confirms Hyper-Threading flaw in several CPUs | [hn-50781892.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-2/hn-50781892.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@58dd762d2607f5ad173f3441f76539327e4cbc38/hn-50781892.mp4) | [story](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m) | 2026-12-06 18:09 |  |
+| Local models are good enough now | [hn-50783316.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-2/hn-50783316.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ffc571602af567bced8d31a24ef1b37f538a15a2/hn-50783316.mp4) | [story](https://www.potluria.com/blog/local-models-are-good-enough-now) | 2026-12-06 18:08 |  |
+| Usain Bolt's 9.58 World Record, Explained with Calculus | [reading-abakcus-usain-bolt-world-record-calculus.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-2/reading-abakcus-usain-bolt-world-record-calculus.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@51e3e2b2d35e41f3c99a9a794e86d17344b1c2e3/reading-abakcus-usain-bolt-world-record-calculus.mp4) | [story](https://abakcus.com/articles/usain-bolt-world-record-calculus) | 2026-12-06 18:08 |  |
+| 50 Real-Life Applications of Calculus in Everyday Life | [reading-abakcus-calculus-in-everyday-life.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-2/reading-abakcus-calculus-in-everyday-life.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f725a5e0971c152816197555fdbf7f8fae2c9b79/reading-abakcus-calculus-in-everyday-life.mp4) | [story](https://abakcus.com/articles/calculus-in-everyday-life) | 2026-12-06 18:07 |  |
+| LLM UI smells and how to avoid them | [hn-50783703.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-2/hn-50783703.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@92443b266410d6cca5def275244a610ac9ada61f/hn-50783703.mp4) | [story](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | 2026-12-06 18:06 |  |
+| Cracking the cryptogram in a Zürich law firm's window | [hn-50785014.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50785014.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0008acc4fdab1eea2b7eeeb95ca271505078cc76/hn-50785014.mp4) | [story](https://www.dogatekin.com/blog/zurich-cryptogram/) | 2026-12-06 18:05 |  |
+| Mid-conversation system instructions in the Gemini API | [hn-50785466.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50785466.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@794d92e362a42f72b67b5833529bc38ec62ad52a/hn-50785466.mp4) | [story](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) | 2026-12-06 18:05 |  |
 | Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming | [hn-50755200.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50755200.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eb36ba98e07d4ecbbc329b79b9deaa8832377121/hn-50755200.mp4) | [story](https://www.youtube.com/watch?v=-1AajkwngqM) | 2026-12-06 09:00 |  |
 | Your Attention Costs $100k | [hn-50772169.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50772169.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7e6ccf1a0ca5262cc1056cc611dc3c4b1c011d2d/hn-50772169.mp4) | [story](https://tornikeo.com/your-attention-costs-100k/) | 2026-12-06 08:59 |  |
 | DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166 | [hn-50776787.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261206-1/hn-50776787.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2db716e120a6cce68b599f7d991ec07560069b52/hn-50776787.mp4) | [story](https://dreamstation.systems/personal/dkimdebian.html) | 2026-12-06 08:59 |  |
