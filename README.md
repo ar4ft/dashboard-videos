@@ -17,7 +17,20 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (653)
+## Videos (661)
+
+### 2026-12-07 (8)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2 | [hn-50787943.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-1/hn-50787943.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c1989a28b8014dc4e8b406005e322db0e0d3c1a0/hn-50787943.mp4) | [story](https://ashutoshai.com/showcase/guides/local-family-medical-companion) | 2026-12-07 08:13 |  |
+| Open source firmware for MediaTek MT7601U USB WiFi cards | [hn-50788025.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-1/hn-50788025.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@179eee28bf60486d650704c9c191a078eb521c4f/hn-50788025.mp4) | [story](https://github.com/matu6968/open-mt7601u-fw) | 2026-12-07 08:12 |  |
+| Show HN: German Enigma Machine Walkthrough | [hn-50788058.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-1/hn-50788058.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ba95bb329f93d5b71adea756a1566636fad259b6/hn-50788058.mp4) | [story](https://raemond.com/enigma/) | 2026-12-07 08:11 |  |
+| The Golden Ratio: What It Is, Formula, Examples and Myths | [reading-abakcus-golden-ratio.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-1/reading-abakcus-golden-ratio.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1a7dfb1a6f40b09eaba9c2ae310e9262f10422a6/reading-abakcus-golden-ratio.mp4) | [story](https://abakcus.com/articles/golden-ratio) | 2026-12-07 08:11 |  |
+| FreeCAD 26.3 released, moving to three releases a year | [hn-50790663.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-1/hn-50790663.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e159b70282044418639917a107b80468d4a5ccb3/hn-50790663.mp4) | [story](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3) | 2026-12-07 08:10 |  |
+| What AI math is like: a look into the sub-n-log-n multiplication algorithm | [hn-50792109.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-1/hn-50792109.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3a4c56c993dd7f855f69ff428bb264478a3d2d64/hn-50792109.mp4) | [story](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html) | 2026-12-07 08:09 |  |
+| Astronomers Release the Most Detailed 3D Map of the Milky Way | [reading-wired-most-detailed-3d-milky-way-map.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-1/reading-wired-most-detailed-3d-milky-way-map.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c4788a749bbede76a79a69f00242b36bb4e3f7ef/reading-wired-most-detailed-3d-milky-way-map.mp4) | [story](https://www.wired.com/story/most-detailed-3d-milky-way-map/) | 2026-12-07 08:08 |  |
+| RCE Exploit in TeamViewer | [hn-50793983.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-1/hn-50793983.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e32077486244b98fcf391738e8f3de7ad444fee8/hn-50793983.mp4) | [story](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) | 2026-12-07 08:07 |  |
 
 ### 2026-12-06 (29)
 
