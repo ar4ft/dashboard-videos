@@ -17,12 +17,19 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (683)
+## Videos (690)
 
-### 2026-12-07 (30)
+### 2026-12-07 (37)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| No Internet, No Problem: LoRa for an Off-Grid Alpine Hut | [hn-50793627.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-3/hn-50793627.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@162934a0c6e004096009ff60158eecc255215de0/hn-50793627.mp4) | [story](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) | 2026-12-07 18:08 |  |
+| P-256, Workhorse Elliptic Curve, Dies at 29 | [hn-50794739.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-3/hn-50794739.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8e701e919a361cf2fd45234d5b7e02b2610a53ff/hn-50794739.mp4) | [story](https://www.int08h.com/post/p-256-obituary/) | 2026-12-07 18:08 |  |
+| Little Snitch 7 is available | [hn-50797207.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-3/hn-50797207.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@63e21757a2352970e495a473c98b8c8a95fb5e44/hn-50797207.mp4) | [story](https://www.obdev.at/products/littlesnitch/index.html) | 2026-12-07 18:07 |  |
+| GitHub needs collective moderation primitives | [hn-50797440.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-3/hn-50797440.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2f698098ff5798631eb11797b755fd754503ea33/hn-50797440.mp4) | [story](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives) | 2026-12-07 18:06 |  |
+| They are vibecoding in the field | [hn-50797510.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-3/hn-50797510.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ba0a62b844477592c0871529a770bc1e458c642a/hn-50797510.mp4) | [story](https://fig.blue/posts/they-are-vibecoding-in-the-field/) | 2026-12-07 18:06 |  |
+| Cohere Transcribe 2: Open-Weight Speech Recognition | [hn-50799662.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-3/hn-50799662.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@548a55116b828c86a765bfd3d7ea3d77190704a7/hn-50799662.mp4) | [story](https://cohere.com/blog/transcribe-2) | 2026-12-07 18:05 |  |
+| Unprivileged users can hijack TCP ports on Linux kernels since 4.11 | [hn-50800677.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-2/hn-50800677.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@afbd49cdbfbd77a9dae4770881513797841a94cb/hn-50800677.mp4) | [story](https://www.openwall.com/lists/oss-security/2026/12/07/3) | 2026-12-07 18:04 |  |
 | Ai2 releases Molmo 3, an open vision model that understands 3D space | [reading-simplifyingai-ai2-releases-molmo-3-an-open-vision-model-that-understands.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-2/reading-simplifyingai-ai2-releases-molmo-3-an-open-vision-model-that-understands.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@62ef716acdbdb4d8353cec017f4d68ebe4092f3d/reading-simplifyingai-ai2-releases-molmo-3-an-open-vision-model-that-understands.mp4) | [story](https://allenai.org/blog/molmo3) | 2026-12-07 09:53 |  |
 | Next.js 16.5 released | [reading-reactdigest-next-js-16-5-released.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-2/reading-reactdigest-next-js-16-5-released.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2853625a8d4ff13f50f792654b8b79520f3cfb27/reading-reactdigest-next-js-16-5-released.mp4) | [story](https://nextjs.org/blog/next-16-5) | 2026-12-07 09:53 |  |
 | The last human release of SQLite | [tldr-the-last-human-release-of-sqlite.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261207-2/tldr-the-last-human-release-of-sqlite.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0a5f14b048187c0c3958d3d8bb18ff4e10c479a1/tldr-the-last-human-release-of-sqlite.mp4) | [story](https://hackernoon.com/the-last-human-release-of-sqlite) | 2026-12-07 09:52 |  |
