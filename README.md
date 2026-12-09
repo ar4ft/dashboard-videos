@@ -17,12 +17,14 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (753)
+## Videos (755)
 
-### 2026-12-09 (12)
+### 2026-12-09 (14)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256 | [hn-50771154.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/hn-50771154.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@054c9435e9721181f67293fae2bc43b8a122128d/hn-50771154.mp4) | [story](https://twitter.com/paulmillr/status/2129049156719427881) | 2026-12-09 08:54 |  |
+| Solving the 1B Concurrent Connections (C1B) Problem on My Laptop | [hn-50745221.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/hn-50745221.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8c0f8643a822f02d4bb4186c1563a9d9c6c251e7/hn-50745221.mp4) | [story](https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/) | 2026-12-09 08:53 |  |
 | Solar Eclipse: What It Is, Types, Safety and Next Dates | [reading-abakcus-solar-eclipse.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/reading-abakcus-solar-eclipse.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@01a7b8e74004d79349ae99bae631e4b28cd10cd8/reading-abakcus-solar-eclipse.mp4) | [story](https://abakcus.com/articles/solar-eclipse) | 2026-12-09 08:50 |  |
 | Updates to our Usage Policy and cyber safeguards for cryptanalysis | [hn-50811208.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/hn-50811208.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@585b9cd4d657088c2cb05c557ed02c799265be22/hn-50811208.mp4) | [story](https://claude.com/changelog/cyber-safeguards-cryptanalysis) | 2026-12-09 08:50 |  |
 | 17 Best Telescopes for Beginners: Every Type and Budget | [reading-abakcus-best-telescopes-for-beginners.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/reading-abakcus-best-telescopes-for-beginners.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d166a654908dc6d19dae61769bbc5fd2e185855e/reading-abakcus-best-telescopes-for-beginners.mp4) | [story](https://abakcus.com/articles/best-telescopes-for-beginners) | 2026-12-09 08:49 |  |
