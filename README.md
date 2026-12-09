@@ -17,12 +17,14 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (766)
+## Videos (768)
 
-### 2026-12-09 (25)
+### 2026-12-09 (27)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| Bitcoin's Migration Trilemma | [tldr-bitcoins-migration-trilemma.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-2/tldr-bitcoins-migration-trilemma.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@067f735049913c8cb32e9614d4281690492d87e4/tldr-bitcoins-migration-trilemma.mp4) | [story](https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma) | 2026-12-09 10:09 |  |
+| UBS Taps Galaxy to Move US Wealth Clients' Crypto Into Spot ETPs | [tldr-ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-spot-etps.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-2/tldr-ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-spot-etps.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@91f7c560af8954689f23766554200044dc8216a6/tldr-ubs-taps-galaxy-to-move-us-wealth-clients-crypto-into-spot-etps.mp4) | [story](https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266) | 2026-12-09 10:09 |  |
 | Secure Your Repository in Two Minutes with gh secure | [tldr-secure-your-repository-in-two-minutes-with-gh-secure.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-2/tldr-secure-your-repository-in-two-minutes-with-gh-secure.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d31a0593c466160d9c6e60f74a45808e0148ad25/tldr-secure-your-repository-in-two-minutes-with-gh-secure.mp4) | [story](https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/) | 2026-12-09 09:49 |  |
 | Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 | [tldr-apple-pushes-to-launch-robotic-version-of-homeview-speaker-in-2027.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-2/tldr-apple-pushes-to-launch-robotic-version-of-homeview-speaker-in-2027.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ab7a24a5984b8db5ce86eb578f1366952b186dc3/tldr-apple-pushes-to-launch-robotic-version-of-homeview-speaker-in-2027.mp4) | [story](https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen) | 2026-12-09 09:48 |  |
 | Is Parquet Good Enough for Your Logs? Benchmarking Cold Search on S3 | [tldr-is-parquet-good-enough-for-your-logs-benchmarking-cold-search-on-s3.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-2/tldr-is-parquet-good-enough-for-your-logs-benchmarking-cold-search-on-s3.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@61c0fdd28220ba8a9ce5eb5e0c402edd4fbd380f/tldr-is-parquet-good-enough-for-your-logs-benchmarking-cold-search-on-s3.mp4) | [story](https://www.datadoghq.com/blog/log-search-engine-benchmark/) | 2026-12-09 09:48 |  |
