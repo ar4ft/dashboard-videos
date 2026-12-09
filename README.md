@@ -17,7 +17,20 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (741)
+## Videos (749)
+
+### 2026-12-09 (8)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| Solar Eclipse: What It Is, Types, Safety and Next Dates | [reading-abakcus-solar-eclipse.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/reading-abakcus-solar-eclipse.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3417c4a0b7c69a6ea95083401d8d10bb3a6c215b/reading-abakcus-solar-eclipse.mp4) | [story](https://abakcus.com/articles/solar-eclipse) | 2026-12-09 08:13 |  |
+| Updates to our Usage Policy and cyber safeguards for cryptanalysis | [hn-50811208.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/hn-50811208.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@46b1e96edbcbc75d3c49a127a3bbdb624e2ab54e/hn-50811208.mp4) | [story](https://claude.com/changelog/cyber-safeguards-cryptanalysis) | 2026-12-09 08:12 |  |
+| 17 Best Telescopes for Beginners: Every Type and Budget | [reading-abakcus-best-telescopes-for-beginners.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/reading-abakcus-best-telescopes-for-beginners.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7393aea3378a9c87522cc7c784b01975a3119a8e/reading-abakcus-best-telescopes-for-beginners.mp4) | [story](https://abakcus.com/articles/best-telescopes-for-beginners) | 2026-12-09 08:11 |  |
+| Anneal – Formal verification for Rust programs in Lean 4 | [hn-50818064.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/hn-50818064.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7ae2fee08a0083a932e8da3402a93b6d0939186c/hn-50818064.mp4) | [story](https://github.com/google/anneal) | 2026-12-09 08:11 |  |
+| Building a networking switch ASIC chip | [hn-50818230.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/hn-50818230.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@da380cbf0161cdfde622db42089325a024d61829/hn-50818230.mp4) | [story](https://essenceia.github.io/projects/expresso/) | 2026-12-09 08:10 |  |
+| SQLite 3.55.0 | [hn-50818487.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/hn-50818487.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e1e26e57917b7da28737753e9f524e5366c20e8f/hn-50818487.mp4) | [story](https://www.sqlite.org/changes.html) | 2026-12-09 08:09 |  |
+| Kodak Revives Microfilm for Long-Term Records Preservation | [hn-50818663.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/hn-50818663.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6dd75e891ad5b849e784b0b34d054c8c413594e0/hn-50818663.mp4) | [story](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) | 2026-12-09 08:09 |  |
+| New York Is Using AI to Clean Up ‘Policy Sludge’ | [reading-wired-new-york-is-using-ai-to-clean-up-policy-sludge.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261209-1/reading-wired-new-york-is-using-ai-to-clean-up-policy-sludge.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@849ce42fcaedfd62508895422f532492b8c7e412/reading-wired-new-york-is-using-ai-to-clean-up-policy-sludge.mp4) | [story](https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/) | 2026-12-09 08:08 |  |
 
 ### 2026-12-08 (51)
 
