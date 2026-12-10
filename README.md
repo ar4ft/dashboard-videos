@@ -17,12 +17,15 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (790)
+## Videos (793)
 
-### 2026-12-10 (10)
+### 2026-12-10 (13)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| Nscale halts construction of $45bn Anthropic data centre | [reading-ft-83cf47c2-070a-4644-baa2-d6329f1f7ec3.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/reading-ft-83cf47c2-070a-4644-baa2-d6329f1f7ec3.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@166de6cff201afa4ae560f4c241b924112de15d1/reading-ft-83cf47c2-070a-4644-baa2-d6329f1f7ec3.mp4) | [story](https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3) | 2026-12-10 08:44 |  |
+| A bill to provide for federal oversight of frontier AI \[pdf\] | [hn-50833479.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50833479.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fc5b90ab8c2b14ed5f8cf43c71423ff232853cfd/hn-50833479.mp4) | [story](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) | 2026-12-10 08:44 |  |
+| 1 AI Ring To Rule Them All | [reading-inc-91449585.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/reading-inc-91449585.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a8244ca86bac0492bfd84e1987c2118b5ee35a84/reading-inc-91449585.mp4) | [story](https://www.inc.com/joe-procopio/1-ai-ring-to-rule-them-all/91449585) | 2026-12-10 08:43 |  |
 | GPUI Has Its Own Repository | [hn-50827147.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50827147.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2f810ee9ec9e0c016aae5cd2176b94470789ddf3/hn-50827147.mp4) | [story](https://zed.dev/blog/gpui-own-repository) | 2026-12-10 08:15 |  |
 | After Oakland installed classroom air purifiers, kids missed less school | [hn-50828982.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50828982.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@13bb10b1fda148255a3ea1a464b7d32d1fd71763/hn-50828982.mp4) | [story](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) | 2026-12-10 08:14 |  |
 | Olo – A whole desktop for Linux, in the spirit of BeOS | [hn-50829167.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50829167.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7a06b5e5be708fce366c92e9e4274c65636c4d08/hn-50829167.mp4) | [story](https://olo-desktop.com/) | 2026-12-10 08:13 |  |
