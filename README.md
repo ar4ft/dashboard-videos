@@ -17,7 +17,22 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (780)
+## Videos (790)
+
+### 2026-12-10 (10)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| GPUI Has Its Own Repository | [hn-50827147.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50827147.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2f810ee9ec9e0c016aae5cd2176b94470789ddf3/hn-50827147.mp4) | [story](https://zed.dev/blog/gpui-own-repository) | 2026-12-10 08:15 |  |
+| After Oakland installed classroom air purifiers, kids missed less school | [hn-50828982.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50828982.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@13bb10b1fda148255a3ea1a464b7d32d1fd71763/hn-50828982.mp4) | [story](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) | 2026-12-10 08:14 |  |
+| Olo – A whole desktop for Linux, in the spirit of BeOS | [hn-50829167.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50829167.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7a06b5e5be708fce366c92e9e4274c65636c4d08/hn-50829167.mp4) | [story](https://olo-desktop.com/) | 2026-12-10 08:13 |  |
+| Meta's Universal Brain Model: one encoder for five brain devices, 113k hours | [hn-50832741.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50832741.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@6a43c515afc01d8e43a405d7199d6bdbb81622be/hn-50832741.mp4) | [story](https://github.com/facebookresearch/universal-brain) | 2026-12-10 08:12 |  |
+| Run iOS 27 as an App on Android | [hn-50833569.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50833569.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fbff783f892bba5c6fd7bd643953598019022c31/hn-50833569.mp4) | [story](https://github.com/tiann/iDroid) | 2026-12-10 08:12 |  |
+| macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled | [hn-50834526.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50834526.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9f4b33acea2287160295b6eba7add72562717d4d/hn-50834526.mp4) | [story](https://lapcatsoftware.com/articles/2026/12/3.html) | 2026-12-10 08:11 |  |
+| Cloudflare's forced withdrawal of 1.1.1.1 from Belgium | [hn-50836021.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50836021.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@467b488e35105cc656602f65e057656c3be16fc8/hn-50836021.mp4) | [story](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) | 2026-12-10 08:10 |  |
+| Free University Lecture Notes | [reading-abakcus-free-university-lecture-notes.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/reading-abakcus-free-university-lecture-notes.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b87aee127de889edd671a3df2cb33be7022ad82d/reading-abakcus-free-university-lecture-notes.mp4) | [story](https://abakcus.com/book-lists/free-university-lecture-notes) | 2026-12-10 08:10 |  |
+| Meta Muse Charm Review: Spectacularly Pointless | [reading-wired-meta-muse-charm.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/reading-wired-meta-muse-charm.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bedd92de189b043a0f92f2b96026d54b4dcf9cc0/reading-wired-meta-muse-charm.mp4) | [story](https://www.wired.com/review/meta-muse-charm/) | 2026-12-10 08:09 |  |
+| GitHub Sponsors took a $1k fee on a $1k donation | [hn-50837118.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261210-1/hn-50837118.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a96459bd0f155fe9fd97d8423fd0ae1d0c5461b3/hn-50837118.mp4) | [story](https://hyperknot.com/blog/github-sponsors-fee-bug/) | 2026-12-10 08:08 |  |
 
 ### 2026-12-09 (39)
 
