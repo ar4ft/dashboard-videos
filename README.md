@@ -17,7 +17,21 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (823)
+## Videos (832)
+
+### 2026-12-11 (9)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded | [hn-50823234.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-1/hn-50823234.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0dd40a72f0607fcdd51b81f1e0e8cd22ffe439a0/hn-50823234.mp4) | [story](https://thanosapollo.org/posts/romacs-intro/) | 2026-12-11 08:12 |  |
+| Kokichi Sugihara's Impossible Objects: Every Illusion Explained | [reading-abakcus-kokichi-sugihara-illusions.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-1/reading-abakcus-kokichi-sugihara-illusions.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@54a1677872cb69c26c1ee10153999f987a5844b3/reading-abakcus-kokichi-sugihara-illusions.mp4) | [story](https://abakcus.com/articles/kokichi-sugihara-illusions) | 2026-12-11 08:11 |  |
+| ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding | [hn-50843159.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-1/hn-50843159.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@952f00038dbc1ff62ebfda2716941e93607daebe/hn-50843159.mp4) | [story](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion) | 2026-12-11 08:11 |  |
+| Visualizing code helps a lot | [hn-50843876.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-1/hn-50843876.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a81925db26e68f27eb700a908ea4ce476dc91688/hn-50843876.mp4) | [story](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot) | 2026-12-11 08:10 |  |
+| Breaking HDCP 2.x – Part 1: Keys in the Firmware | [hn-50846306.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-1/hn-50846306.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@aeb6d0b6cbac20b728f0681b73d93485f65bcc85/hn-50846306.mp4) | [story](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html) | 2026-12-11 08:09 |  |
+| 500 papers report randomly generated numbers as data | [hn-50846518.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-1/hn-50846518.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@603f316a0abf1286bcee1cabbfd85098c0d1ea48/hn-50846518.mp4) | [story](https://blacklight.science/posts/papers-report-rng-data/) | 2026-12-11 08:09 |  |
+| Pretraining data can play a large role in misalignment | [hn-50847451.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-1/hn-50847451.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f6d7a3b12b46a229f93a681c9ef7c5d3725e9ecb/hn-50847451.mp4) | [story](https://alignment.anthropic.com/2026/pretraining-misalignment/) | 2026-12-11 08:08 |  |
+| Compromising Global Passport, Visa and Immigration Systems | [hn-50850084.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-1/hn-50850084.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e4c34ff522f5add19f004e679fd64b5eb3195678/hn-50850084.mp4) | [story](https://eaton-works.com/2026/12/10/god-mode-at-the-border/) | 2026-12-11 08:08 |  |
+| OpenFace – a permanent archive for open-source AI models | [hn-50850418.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-1/hn-50850418.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@84a899369c02c355d9f43590d237036cf25a2b45/hn-50850418.mp4) | [story](https://openface.co/) | 2026-12-11 08:07 |  |
 
 ### 2026-12-10 (43)
 
