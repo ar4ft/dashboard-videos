@@ -17,12 +17,13 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (846)
+## Videos (847)
 
-### 2026-12-11 (23)
+### 2026-12-11 (24)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| The state of AI usage in 2026 | [tldr-the-state-of-ai-usage-in-2026.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-2/tldr-the-state-of-ai-usage-in-2026.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cf2c6f0b05761386a45cafa308beca921805868b/tldr-the-state-of-ai-usage-in-2026.mp4) | [story](https://llmgateway.io/blog/state-of-ai-usage-2026) | 2026-12-11 09:59 |  |
 | Google brings Gemini agent and minis to Workspace | [reading-simplifyingai-google-brings-gemini-agent-and-minis-to-workspace.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-2/reading-simplifyingai-google-brings-gemini-agent-and-minis-to-workspace.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@23212dba07b8036f7c584490cbcf3a633efdeec5/reading-simplifyingai-google-brings-gemini-agent-and-minis-to-workspace.mp4) | [story](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace) | 2026-12-11 09:55 |  |
 | Anthropic launches Explore for Claude artifacts | [reading-simplifyingai-anthropic-launches-explore-for-claude-artifacts.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-2/reading-simplifyingai-anthropic-launches-explore-for-claude-artifacts.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d27b1bed36ead4af47cf854c434afa82567e9b45/reading-simplifyingai-anthropic-launches-explore-for-claude-artifacts.mp4) | [story](https://claude.com/resources/articles/explore-artifacts) | 2026-12-11 09:55 |  |
 | Australia's bumpy ban-iversary | [reading-techbrew-australias-bumpy-ban-iversary.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261211-2/reading-techbrew-australias-bumpy-ban-iversary.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@080e6dc768ec32dce1e8f8aa48ac43c0d0f27bd5/reading-techbrew-australias-bumpy-ban-iversary.mp4) | [story](https://www.techbrew.com/stories/australias-bumpy-ban-iversary) | 2026-12-11 09:54 |  |
