@@ -17,7 +17,21 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (868)
+## Videos (877)
+
+### 2026-12-12 (9)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| Things Named After Riemann: All 88, Explained | [reading-abakcus-things-named-after-riemann.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261212-1/reading-abakcus-things-named-after-riemann.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@64ce76dba0a2bb19c42900ff52be8400080140aa/reading-abakcus-things-named-after-riemann.mp4) | [story](https://abakcus.com/articles/things-named-after-riemann) | 2026-12-12 08:11 |  |
+| Rafael Araujo's 20+ Geometrical Masterpieces | [reading-abakcus-rafael-araujo-geometrical-masterpieces.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261212-1/reading-abakcus-rafael-araujo-geometrical-masterpieces.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2ddffe9339a160c2eceaf4ee0f3dd4c1e01421da/reading-abakcus-rafael-araujo-geometrical-masterpieces.mp4) | [story](https://abakcus.com/rafael-araujo-geometrical-masterpieces) | 2026-12-12 08:10 |  |
+| A Statement from Cryptography Researchers | [hn-50852427.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261212-1/hn-50852427.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@cbd82cb6a832698140ba2fcde7edb3c117a7a47f/hn-50852427.mp4) | [story](https://cryptography-letter.ai) | 2026-12-12 08:10 |  |
+| Lean is cool, but have you heard of Dafny? | [hn-50856392.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261212-1/hn-50856392.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4120151e79eed1a289e7ee8b56001c7641b20889/hn-50856392.mp4) | [story](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny) | 2026-12-12 08:09 |  |
+| GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task | [hn-50859326.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261212-1/hn-50859326.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4c3a4020e2acb48a1931ae247443c41f73af0bb8/hn-50859326.mp4) | [story](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) | 2026-12-12 08:09 |  |
+| Portable Markdown – A PDF Alternative | [hn-50859578.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261212-1/hn-50859578.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bea037860b6e3ac3b341857cfd9a18811fad8a17/hn-50859578.mp4) | [story](https://portablemarkdown.com) | 2026-12-12 08:08 |  |
+| Detecting unreported random number generation in scientific papers | [hn-50859662.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261212-1/hn-50859662.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@15cfbb4e986fcfa7823a07b2933023e19cf67ad2/hn-50859662.mp4) | [story](https://moreisdifferent.blog/p/detecting-random-number-generator) | 2026-12-12 08:08 |  |
+| PostHog got attacked and what we're doing about it | [hn-50860362.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261212-1/hn-50860362.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@df73b3b3a5525fb981ded001e17dbabb94647c6f/hn-50860362.mp4) | [story](https://posthog.com/blog/posthog-attack-dec-2026) | 2026-12-12 08:07 |  |
+| Cosmopolitan v5.0 | [hn-50860580.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261212-1/hn-50860580.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b1a505d17f5f255f6d5fffa41cfc6e77d28d67ea/hn-50860580.mp4) | [story](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) | 2026-12-12 08:06 |  |
 
 ### 2026-12-11 (45)
 
