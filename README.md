@@ -17,7 +17,20 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (910)
+## Videos (918)
+
+### 2026-12-13 (8)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| Debian Linux on 2020 iPad Pro with A12Z SoC | [hn-50869295.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/hn-50869295.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@efa237cb6a184d2ebce6678cbf21fbef64cb89ba/hn-50869295.mp4) | [story](https://github.com/Pauli1Go/a12z-linux) | 2026-12-13 08:10 |  |
+| Zinc: An OCaml Bytecode CPU on FPGA | [hn-50869674.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/hn-50869674.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@db8a6ce5c433bd12dcfe6dab1ae7b61153716157/hn-50869674.mp4) | [story](https://www.tunbury.org/2026/12/02/zinc-fpga/) | 2026-12-13 08:10 |  |
+| Installing PWA just became way easier | [hn-50871407.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/hn-50871407.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@86a7808aa7d8bbef12b66d30680532b6e4424188/hn-50871407.mp4) | [story](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) | 2026-12-13 08:09 |  |
+| Extracting Smart Home Device Firmware with Electromagnetic Fault Injection | [hn-50872883.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/hn-50872883.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4f2e9ed95d3bcd5bf382bcb7a936688b373c65f1/hn-50872883.mp4) | [story](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) | 2026-12-13 08:08 |  |
+| RScode: A VSCode Clone in Rust | [hn-50872936.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/hn-50872936.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c55c47744a0abb12a00f6d1f4be37031efa434af/hn-50872936.mp4) | [story](https://github.com/rokartur/rscode) | 2026-12-13 08:08 |  |
+| Memory safe C and C++, checked at compile time | [hn-50873078.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/hn-50873078.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@95fa8f92541ac4f10a5dd5ae7049b197d00ff0a6/hn-50873078.mp4) | [story](https://safe-c-project.github.io/) | 2026-12-13 08:07 |  |
+| I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here | [reading-wired-i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/reading-wired-i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bd740ca45f31c824f1cc53a85d08872ab30fe19d/reading-wired-i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here.mp4) | [story](https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/) | 2026-12-13 08:06 |  |
+| Root System Drawings: 1,180 Maps of Plants Underground | [reading-abakcus-root-system-drawings.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/reading-abakcus-root-system-drawings.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@353d4cc4c4f84ade3bb52e157cf8bf0a695bcd28/reading-abakcus-root-system-drawings.mp4) | [story](https://abakcus.com/articles/root-system-drawings) | 2026-12-13 08:06 |  |
 
 ### 2026-12-12 (42)
 
