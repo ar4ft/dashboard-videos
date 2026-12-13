@@ -17,12 +17,15 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (922)
+## Videos (925)
 
-### 2026-12-13 (12)
+### 2026-12-13 (15)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| Canva Launches Cora, an AI Agent That Builds Whole Design Projects | [reading-simplifyingai-canva-launches-cora-an-ai-agent-that-builds-whole-design-p.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/reading-simplifyingai-canva-launches-cora-an-ai-agent-that-builds-whole-design-p.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d5ac452800b5b538f49e1510b2139fc348bd4783/reading-simplifyingai-canva-launches-cora-an-ai-agent-that-builds-whole-design-p.mp4) | [story](https://www.businesswire.com/news/home/20261208256233/en/) | 2026-12-13 12:07 |  |
+| Orca Runs Claude Code, Codex, and Other Agents Side by Side | [reading-simplifyingai-orca-runs-claude-code-codex-and-other-agents-side-by-side.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/reading-simplifyingai-orca-runs-claude-code-codex-and-other-agents-side-by-side.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@37936d7bf39724656f03e19bce812bd74e355473/reading-simplifyingai-orca-runs-claude-code-codex-and-other-agents-side-by-side.mp4) | [story](https://github.com/stablyai/orca) | 2026-12-13 12:06 |  |
+| Magnitude Runs Big Open Models on Everyday PCs Using Your GPU, RAM, and SSD | [reading-simplifyingai-magnitude-runs-big-open-models-on-everyday-pcs-using-your-.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/reading-simplifyingai-magnitude-runs-big-open-models-on-everyday-pcs-using-your-.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4b98413013652b35b5d344da3aaf04028fd898cd/reading-simplifyingai-magnitude-runs-big-open-models-on-everyday-pcs-using-your-.mp4) | [story](https://github.com/magnitudedev/magnitude) | 2026-12-13 12:05 |  |
 | The abc conjecture \[pdf\] | [hn-50867875.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/hn-50867875.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fabfe77db85fc300a31deee6ab329d819bd206fd/hn-50867875.mp4) | [story](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) | 2026-12-13 08:20 |  |
 | Debian Linux on 2020 iPad Pro with A12Z SoC | [hn-50869295.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/hn-50869295.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@993ddc803e4dec01b7717d867c670ae4f6873489/hn-50869295.mp4) | [story](https://github.com/Pauli1Go/a12z-linux) | 2026-12-13 08:20 |  |
 | Zinc: An OCaml Bytecode CPU on FPGA | [hn-50869674.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261213-1/hn-50869674.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@907bbabf613c364dec55532436ffb5654e3449a6/hn-50869674.mp4) | [story](https://www.tunbury.org/2026/12/02/zinc-fpga/) | 2026-12-13 08:19 |  |
