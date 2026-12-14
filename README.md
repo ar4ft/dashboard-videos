@@ -17,7 +17,18 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (944)
+## Videos (950)
+
+### 2026-12-14 (6)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| Opus and Sonnet keep breaking written rules in skills | [hn-50872677.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261214-1/hn-50872677.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3894c748a587dd9011497eea36493a7a9c73c40c/hn-50872677.mp4) | [story](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models) | 2026-12-14 08:13 |  |
+| First steps on a new server | [hn-50876802.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261214-1/hn-50876802.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a342173f0a294f1939515fb18353ac3803171368/hn-50876802.mp4) | [story](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/) | 2026-12-14 08:12 |  |
+| Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026 | [hn-50880582.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261214-1/hn-50880582.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1c66275765907ebe582bc9f9749d6976f583a34e/hn-50880582.mp4) | [story](https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/) | 2026-12-14 08:11 |  |
+| Native macOS on OnePlus Pad 2 Pro | [hn-50881180.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261214-1/hn-50881180.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e0e798871a6719683a67699c0c0afb7e13504bc0/hn-50881180.mp4) | [story](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md) | 2026-12-14 08:10 |  |
+| I’m leaving Canonical and planning to support open source software in Namibia | [hn-50882876.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261214-1/hn-50882876.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a652661eb4651b7cc67de8bccec9093a26a5bf3a/hn-50882876.mp4) | [story](https://vurt.org/articles/leaving-canonical/) | 2026-12-14 08:10 |  |
+| Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against | [reading-wired-axon-taser-drone-face-recognition-investigation.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261214-1/reading-wired-axon-taser-drone-face-recognition-investigation.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2251b1321fffb96d46e53d84ea0b0d424091a6ba/reading-wired-axon-taser-drone-face-recognition-investigation.mp4) | [story](https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/) | 2026-12-14 08:09 |  |
 
 ### 2026-12-13 (34)
 
