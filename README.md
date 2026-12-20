@@ -17,12 +17,14 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (1204)
+## Videos (1206)
 
-### 2026-12-20 (12)
+### 2026-12-20 (14)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| My first restored book: A Byte of Python by Swaroop C H | [reading-aiweekly-my-first-restored-book-a-byte-of-python-by-swaroop-c-h.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261220-1/reading-aiweekly-my-first-restored-book-a-byte-of-python-by-swaroop-c-h.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@aab53caac837ff27092fdd0aa8069519ade55c3f/reading-aiweekly-my-first-restored-book-a-byte-of-python-by-swaroop-c-h.mp4) | [story](https://aiweekly.substack.com/p/my-first-restored-book-a-byte-of) | 2026-12-20 09:40 |  |
+| AI toys face bans for telling chilling tales | [reading-morningbrew-ai-toys-face-bans-for-telling-chilling-tales.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261220-1/reading-morningbrew-ai-toys-face-bans-for-telling-chilling-tales.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f2163a572aa5c4a4dfbec568689f021a6eb39f4c/reading-morningbrew-ai-toys-face-bans-for-telling-chilling-tales.mp4) | [story](https://www.morningbrew.com/stories/ai-toys-face-bans-for-telling-chilling-tales) | 2026-12-20 09:39 |  |
 | Show HN: Supergif – Rethinking GIF compression 38 years later | [hn-50950997.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261220-1/hn-50950997.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eac8d75745ac0fc6fe52b38b3d262122f6b333e7/hn-50950997.mp4) | [story](https://github.com/jordanful/supergif) | 2026-12-20 08:12 |  |
 | Replicas halved p99 for my vector search; shards didn't | [hn-50955262.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261220-1/hn-50955262.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@00f557e4c14c6265344410691c39c67aa3c2441a/hn-50955262.mp4) | [story](https://philipychen.com/writing/replicate-vs-shard/) | 2026-12-20 08:12 |  |
 | Signal Desktop Retains Contact Info After You Delete a Chat | [hn-50969998.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261220-1/hn-50969998.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@840750704ec570c60a68ea79e9b4d95ea70df425/hn-50969998.mp4) | [story](https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/) | 2026-12-20 08:11 |  |
