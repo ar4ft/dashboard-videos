@@ -17,12 +17,13 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (1217)
+## Videos (1218)
 
-### 2026-12-20 (25)
+### 2026-12-20 (26)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| Show HN: Tiny Camera with Lidar and SLAM for drones and robots | [hn-50939404.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261220-2/hn-50939404.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@74e65479b141e6be6cad27fdfeae572b8d140caf/hn-50939404.mp4) | [story](https://mightycamera.com/pro) | 2026-12-20 18:46 |  |
 | Mistral 5 Architecture Notes | [hn-50952276.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261220-2/hn-50952276.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4426f06932d78275eb44bde98f32ba54ba442bfd/hn-50952276.mp4) | [story](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) | 2026-12-20 18:41 |  |
 | City Wikis could make the internet kinda fun again | [hn-50955613.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261220-2/hn-50955613.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a2e0cb81cf126a025fce7465d981bb7a41f3d7f6/hn-50955613.mp4) | [story](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) | 2026-12-20 18:41 |  |
 | The next version of Bluetooth will stream video | [hn-50960527.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261220-2/hn-50960527.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fc9949f13a436d24c3c9075774545dcb7472c592/hn-50960527.mp4) | [story](https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/) | 2026-12-20 18:40 |  |
