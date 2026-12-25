@@ -17,7 +17,24 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (1381)
+## Videos (1393)
+
+### 2026-12-25 (12)
+
+| Title | File | CDN | Story | Created | Pinned |
+|---|---|---|---|---|---|
+| Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit | [hn-51024401.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/hn-51024401.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@86a8f60f3ca570d12590de692c11c94bb04758b1/hn-51024401.mp4) | [story](https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit) | 2026-12-25 08:10 |  |
+| Dutch court orders Meta to halt sales of smart glasses in the Netherlands | [hn-51036098.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/hn-51036098.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@801aa10d8d26ecf2d046aac4d7f8f46b1209a301/hn-51036098.mp4) | [story](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) | 2026-12-25 08:10 |  |
+| An Ode to Header Files (2025) | [hn-51041097.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/hn-51041097.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fb1e62e6dbcf9c7fff24128710e4edeea99becd9/hn-51041097.mp4) | [story](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html) | 2026-12-25 08:09 |  |
+| Roc is sans-io | [hn-51042528.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/hn-51042528.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@044c0f1d694dfd092f60d1c91b7ad2870262ad67/hn-51042528.mp4) | [story](https://arjunbajaj.com/roc-is-sans-io/) | 2026-12-25 08:09 |  |
+| What's New in Ruby 4.1 | [hn-51045612.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/hn-51045612.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e1b47b5ed3995c11ad6f88be65b899a846bcc541/hn-51045612.mp4) | [story](https://nithinbekal.com/posts/ruby-4-1/) | 2026-12-25 08:08 |  |
+| Anacron was backdoored, what now | [hn-51045657.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/hn-51045657.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@da4b7a541312e463a498b1d0142884ba30315364/hn-51045657.mp4) | [story](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/) | 2026-12-25 08:08 |  |
+| Opus had silently removed full protein sequences from our mutation SFT data | [hn-51046440.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/hn-51046440.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2133b6795651351994720f9cf4e64b9c04b571f5/hn-51046440.mp4) | [story](https://twitter.com/wufang40615703/status/2136311263143874671) | 2026-12-25 08:07 |  |
+| Making iOS Apps Discoverable Through Apple Visual Intelligence (iOS 26) | [reading-medium-making-ios-apps-discoverable-through-apple-visual-intelligence-io.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/reading-medium-making-ios-apps-discoverable-through-apple-visual-intelligence-io.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@50421d85192978efa2b20dd48756dbe8701a6c50/reading-medium-making-ios-apps-discoverable-through-apple-visual-intelligence-io.mp4) | [story](https://medium.com/@srinithikuberan/making-ios-apps-discoverable-through-apple-visual-intelligence-ios-26-2dbf58112754) | 2026-12-25 08:07 |  |
+| Folding Phones Finally Broke Through in 2026 | [reading-wired-expired-tired-wired-foldable-phones.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/reading-wired-expired-tired-wired-foldable-phones.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d23c34860a03ceed97dc0d0bf422c285049b6ec1/reading-wired-expired-tired-wired-foldable-phones.mp4) | [story](https://www.wired.com/story/expired-tired-wired-foldable-phones/) | 2026-12-25 08:06 |  |
+| Amazon opens door to AI shopping assistants despite ad revenue threat | [reading-ft-6489947b-c3c4-41b2-a175-f8d1b5427191.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/reading-ft-6489947b-c3c4-41b2-a175-f8d1b5427191.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@28eb35d0aab243e47523480e4123c33111bedbde/reading-ft-6489947b-c3c4-41b2-a175-f8d1b5427191.mp4) | [story](https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191) | 2026-12-25 08:06 |  |
+| Trying Nuance Audio's Glasses | [hn-51048483.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/hn-51048483.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@867a7ffa2f170259274db8e5282c2f44b693d393/hn-51048483.mp4) | [story](https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html) | 2026-12-25 08:05 |  |
+| FancyZones for Mac | [hn-51048504.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261225-1/hn-51048504.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5f1f62ced4f4e61d0ce9efc84e5ad7d18477a952/hn-51048504.mp4) | [story](https://github.com/joshuawendrich/xzones) | 2026-12-25 08:05 |  |
 
 ### 2026-12-24 (42)
 
