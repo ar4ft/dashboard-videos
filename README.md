@@ -17,12 +17,14 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (1434)
+## Videos (1436)
 
-### 2026-12-26 (14)
+### 2026-12-26 (16)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| In Memoriam: We lost a world without rogue AI | [reading-morningbrew-in-memoriam-we-lost-a-world-without-rogue-ai.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261226-2/reading-morningbrew-in-memoriam-we-lost-a-world-without-rogue-ai.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7f4ea8aa2bf68ad1de6ba5f2ce12ccd01f698ac1/reading-morningbrew-in-memoriam-we-lost-a-world-without-rogue-ai.mp4) | [story](https://www.morningbrew.com/stories/in-memoriam-we-lost-a-world-without-rogue-ai) | 2026-12-26 09:40 |  |
+| Business story of the year: Jensen, Jensen, Jensen | [reading-morningbrew-business-story-of-the-year-jensen-jensen-jensen.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261226-2/reading-morningbrew-business-story-of-the-year-jensen-jensen-jensen.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@371071d714d96cc5d0e3554400870ed113bfa0dc/reading-morningbrew-business-story-of-the-year-jensen-jensen-jensen.mp4) | [story](https://www.morningbrew.com/stories/business-story-of-the-year-jensen-jensen-jensen) | 2026-12-26 09:39 |  |
 | A proposal for a new KDE design system | [hn-51046184.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261226-1/hn-51046184.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@858b3005ca800f0f482a7904296cbaa188191a03/hn-51046184.mp4) | [story](https://thelibre.news/a-proposal-for-a-new-kde-styling-system/) | 2026-12-26 08:43 |  |
 | C-Portify: USB-B to USB-C conversion kit | [hn-51047663.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261226-1/hn-51047663.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0f569d6ada4fcaa074d680f6693b6010014b7707/hn-51047663.mp4) | [story](https://github.com/1c3d1v3r/C-Portify) | 2026-12-26 08:42 |  |
 | Challenging projects every programmer should try (2019) | [hn-51052301.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261226-1/hn-51052301.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9192164f96396574dd68f58b363a6054498ebc96/hn-51052301.mp4) | [story](https://austinhenley.com/blog/challengingprojects.html) | 2026-12-26 08:42 |  |
