@@ -17,12 +17,13 @@ The `main` branch only holds this index. The MP4s live on other branches:
 
 Use the branch picker above, or the **File** links below.
 
-## Videos (1464)
+## Videos (1465)
 
-### 2026-12-27 (14)
+### 2026-12-27 (15)
 
 | Title | File | CDN | Story | Created | Pinned |
 |---|---|---|---|---|---|
+| You didn’t see these big business moves coming | [reading-morningbrew-you-didnt-see-these-big-business-moves-coming.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261227-1/reading-morningbrew-you-didnt-see-these-big-business-moves-coming.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@38fce25a96b6254dc2ce095ee5d64a510e1511ce/reading-morningbrew-you-didnt-see-these-big-business-moves-coming.mp4) | [story](https://www.morningbrew.com/stories/you-didnt-see-these-big-business-moves-coming) | 2026-12-27 09:39 |  |
 | The bitter lesson of biology: Compute doesn’t always win | [hn-51061657.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261227-1/hn-51061657.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8d6502598670888a3b2000b10b1da5f0cbf9ca9f/hn-51061657.mp4) | [story](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) | 2026-12-27 08:17 |  |
 | Filling arbitrary shapes with non-overlapping procedural floral patterns | [hn-51065904.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261227-1/hn-51065904.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2a11838ef651bb9ab60d126fe38bd53494dc2239/hn-51065904.mp4) | [story](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) | 2026-12-27 08:16 |  |
 | C/C++: Faster Than Light Compiler | [hn-51066178.mp4](https://github.com/ar4ft/dashboard-videos/blob/v-20261227-1/hn-51066178.mp4) | [jsDelivr](https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@94bcbda9252899925c82e883083c1078db9c5a48/hn-51066178.mp4) | [story](https://rysana.com/ftlc) | 2026-12-27 08:15 |  |
